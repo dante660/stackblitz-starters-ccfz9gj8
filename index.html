@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Neko Zone</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<img src="logo.png" alt="Neko Zone">
+
+</div>
+
+<div class="search">
+
+<span class="material-icons-outlined">
+search
+</span>
+
+<input
+type="text"
+placeholder="Search anime...">
+
+</div>
+
+<a href="#" class="profile-btn">
+
+<span class="material-icons-outlined">
+person
+</span>
+
+</a>
+
+</header>
+
+<main>
+
+<div id="posts"></div>
+
+</main>
+
+<a href="#" class="create-post">
+
+<span class="material-icons-outlined">
+add
+</span>
+
+</a>
+
+<nav class="bottom-nav">
+
+<a href="#" class="active">
+
+<span class="material-icons-outlined">
+home
+</span>
+
+<p>Home</p>
+
+</a>
+
+<a href="#">
+
+<span class="material-icons-outlined">
+dynamic_feed
+</span>
+
+<p>Anime Feed</p>
+
+</a>
+
+<a href="#">
+
+<span class="material-icons-outlined">
+forum
+</span>
+
+<p>Chats</p>
+
+</a>
+
+</nav>
+
+<!-- Register Modal -->
+
+<div class="modal" id="registerModal">
+
+<div class="modal-box">
+
+<h2>Create Account</h2>
+
+<input
+type="text"
+placeholder="Username">
+
+<input
+type="email"
+placeholder="Email">
+
+<input
+type="password"
+placeholder="Password">
+
+<input
+type="password"
+placeholder="Confirm Password">
+
+<button>
+
+Create Account
+
+</button>
+
+<p>
+
+Already have an account?
+
+<a href="#">
+
+Sign In
+
+</a>
+
+</p>
+
+</div>
+
+</div>
+
+<!-- Create Post Modal -->
+
+<div class="modal" id="postModal">
+
+  <div class="modal-box">
+
+      <h2>Create Post</h2>
+
+      <input
+          type="text"
+          id="postTitle"
+          placeholder="Post title">
+
+      <select id="category">
+
+          <option>News</option>
+          <option>Discussion</option>
+          <option>Fan Art</option>
+          <option>Meme</option>
+          <option>Question</option>
+          <option>Episode Review</option>
+          <option>Recommendation</option>
+
+      </select>
+
+      <textarea
+          id="postContent"
+          placeholder="What's happening?"></textarea>
+
+      <button id="publishBtn">
+
+          Publish
+
+      </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
